@@ -23,3 +23,6 @@ public class RequestSender {
 // cd lab2
 // docker-compose up --build
 // docker-compose up client
+// docker-compose stop app2
+// docker-compose start app2
+// docker-compose run --no-deps client

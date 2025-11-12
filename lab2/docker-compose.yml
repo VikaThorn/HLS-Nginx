@@ -26,6 +26,11 @@ services:
     environment:
       - INSTANCE_ID=App3
 
+  app4:
+    build: ./app
+    environment:
+      - INSTANCE_ID=App4
+
   client:
     build: ./client
     depends_on:
